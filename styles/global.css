@@ -19,4 +19,38 @@
   --gray-400:#292C34;
   --gray-500:#16181D;
   --gray-600:#0D0E11;
+
+  /* Font Families */
+  --font-family-asap: "Asap", sans-serif;
+  --font-family-inconsolata: "Inconsolata", monospace;
+  --font-family-maven: "Maven Pro", sans-serif;
+
+  --title-lg: 700 56px/120% var(--font-family-asap);
+  --title-md: 700 24px/120% var(--font-family-asap);
+  --title-sm: 700 16px/120% var(--font-family-asap);
+
+  --text: 400 20px/120% var(--font-family-inconsolata);
+  --text-md: 400 16px/140% var(--font-family-maven);
+  --text-sm: 400 14px/140% var(--font-family-maven) 
+
+
+}
+
+body {
+  font: var(--text);
+  color: var(--gray-100);
+  background-color: var(--gray-400);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: var(--blue);
+}
+
+h1, h2, h3 {
+  font: inherit;
 }
