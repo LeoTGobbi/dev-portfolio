@@ -1,0 +1,28 @@
+
+.grid {
+  display: grid;
+}
+
+.grid-flow-col {
+  grid-auto-flow: column;
+}
+
+.text-subtitle {
+  font: var(--text);
+  color: var(--gray-200);
+  
+}
+
+.text-lg {
+  font: var(--title-lg);
+}
+
+.text-sm {
+  font: var(--text-sm);
+  color: var(--gray-300);
+  
+}
+
+.destaque {
+  color: #E3646E;
+}

@@ -1,0 +1,11 @@
+#primary {
+  background-image: url(../assets/images/Background_Intro.png);
+  background-size: cover;
+  padding: 120px 163px 183px;
+   
+  nav {
+    margin-top: 80px;
+  }
+
+  
+}
