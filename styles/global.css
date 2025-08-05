@@ -164,6 +164,113 @@ h1, h2, h3 {
   gap: 24px;
 }
 
+.media-container {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+
+  width: 400px;
+  height: 68px;
+  border-radius: 8px;
+  padding: 0 20px;
+  background-color: var(--gray-400);
+
+  .media-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  }
+
+  
+    
+  
+  .icon-ld {
+      background-image: url(../assets/icons/linkedin.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-ig {
+      background-image: url(../assets/icons/instagram.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-gh {
+      background-image: url(../assets/icons/GitHub.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-em {
+      background-image: url(../assets/icons/email.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+    
+      
+
+  .media-left span {     
+    font: 500 16px/140% var(--font-family-maven);
+    color: var(--gray-200);
+    
+  }
+
+  .media-container img {
+  width: 16px;
+  height: 16px;
+}
+  
+}
+
+.media-container:hover {
+  
+  border: 1.5px solid var(--blue);
+  
+    .icon-ld {
+      background-image: url(../assets/icons/linkedin\ -\ hover.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-ig {
+      background-image: url(../assets/icons/instagram\ -\ hover.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-gh {
+      background-image: url(../assets/icons/GitHub\ -\ hover.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+    .icon-em {
+      background-image: url(../assets/icons/email\ -\ hover.svg);
+      background-repeat: no-repeat;
+      background-size: contain;
+      width: 22.75px;
+      height: 22.75px;
+    }
+
+}
+
+
+
 
 
 

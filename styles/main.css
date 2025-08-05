@@ -7,3 +7,13 @@
   max-width: 888px;
   margin: 56px auto;
 }
+
+#media {
+  display: grid;
+  gap: 16px;
+  max-width: 400px;
+  margin: 48px auto;
+  
+
+  
+}
