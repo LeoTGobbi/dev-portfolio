@@ -85,9 +85,47 @@ h1, h2, h3 {
     color: none;
   
   }
-  
 }
 
+.grid-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+
+
+}
+
+.content-container {
+  
+  width: 330px;
+  height: 280px;
+  border-radius: 12px;
+  background-color: var(--gray-400);
+  padding: 12px;
+  
+
+  h3 {
+    
+    margin-top: 24px;
+    font: var(--title-sm);
+    color: var(--gray-100);
+  }
+
+  p {
+    margin-top: 8px;
+    font: var(--text-sm);
+    color: var(--gray-200);
+  }
+
+  img {
+    width: 306px;
+    height: 156px;
+    border-radius: 8px;
+  }
+
+
+
+}
 
 
 
