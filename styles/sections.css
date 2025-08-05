@@ -1,11 +1,26 @@
 #primary {
   background-image: url(../assets/images/Background_Intro.png);
-  background-size: cover;
+  background-size: contain;
   padding: 120px 163px 183px;
    
   nav {
-    margin-top: 80px;
+    gap: 16px;
+    max-width: 754px;
+    margin: 80px auto 0px;
+  }
+
+ #scroll {
+  max-width: 754px;
+  margin: 94px auto;
+  width: 32px;
+  height: 32px;
+ }
+  
+
+
+
+
   }
 
   
-}
+

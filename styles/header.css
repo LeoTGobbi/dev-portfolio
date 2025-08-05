@@ -11,9 +11,17 @@
 
   h2 {
     margin-bottom: 8px;
+    color: var(--gray-200);
   }
 
   h1 {
     margin-bottom: 20px;
+    color: var(--gray-100);
   }
+
+  h3 {
+    color: var(--gray-300);
+  }
+
+ 
 }
