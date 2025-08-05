@@ -129,6 +129,41 @@ h1, h2, h3 {
  border: 1.5px solid var(--gray-300);
 }
 
+.content-container-serv {
+  width: 280px;
+  height: 155px;
+  border-radius: 12px;
+  padding: 20px;
+  border: 2px solid var(--gray-500);
+  
+  
+
+  h3 {
+    
+    margin-top: 20px;
+    font: var(--title-sm);
+    color: var(--gray-100);
+  }
+
+  p {
+    margin-top: 8px;
+    font: var(--text-sm);
+    color: var(--gray-200);
+  }
+
+  img {
+    width: 48px;
+    aspect-ratio: 1/1;
+  }
+
+}
+
+.grid-main-serv {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
 
 
 

@@ -26,5 +26,11 @@
   padding: 88px 120px 120px;
   background-color: var(--gray-600);
 }
+
+#fourth {
+  background-image: url(../assets/images/Background_Intro.png);
+  background-size: cover;
+  padding: 120px 163px 183px;
+}
   
 
